@@ -34,4 +34,8 @@ On this page you will find documentation in that explain step by step setup and 
 2. **[Reverse Proxy with Minikube](https://github.com/juandariasgomez/virtual_resources/wiki/reverse-proxy-minikube)**
 3. **[Use of Minikube, Kubectl and Helm](https://github.com/juandariasgomez/virtual_resources/wiki/use-minikube-kubectl-helm)**
 
+## Other projects
+1. **[CI/CD Cycle Using GitHub Actions](https://github.com/juandariasgomez/turnos-system.git)**
+2. **[IaC_AWS_Terraform](https://github.com/juandariasgomez/IaC_AWS_Terraform.git)**
+
 ### Contact: [juandariasgomez@gmail.com]
