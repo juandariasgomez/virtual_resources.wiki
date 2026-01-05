@@ -804,7 +804,7 @@ variable "environment" {
 
 **NOTE:** As you can see, we are including an `agent_config.sh` file, to install different tools and establish the connection with the Jenkis controller server. This provides a recommended tools stac for CI/CD environments. Also, `Environment="MAVEN_OPTS=-Djdk.tls.client.protocols=TLSv1.2 -Djdk.tls.server.enableSessionTicketExtension=false -Djdk.tls.client.enableSessionTicketExtension=false"` is defined for older Java versions, ensuring connection with artifact repositories.
 
-All content is in the repository [Launch Epehemeral Agents using Jenkins and Terraform](https://github.com/juancamilocc/launch-ephemeral-jenkins-agents.git).
+All content is in the repository [Launch Epehemeral Agents using Jenkins and Terraform](https://github.com/juandariasgomez/launch-ephemeral-jenkins-agents.git).
 
 ## Create Jenkins Jobs to launch and delete the Ephemeral Agent
 

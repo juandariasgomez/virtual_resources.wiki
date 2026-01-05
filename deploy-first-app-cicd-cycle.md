@@ -8,11 +8,11 @@ You can view the general workflow here.
 
 As you can see in the workflow above, the developer uploads changes to the GitHub repository. After that, `Jenkins` starts the process of building and pushing, while `ArgoCD` is responsible for deploying the new version of the application, including the changes.
 
-**NOTE:** This guide assummes that the user already has deployed Jenkins and ArgoCD in a Kubernetes cluster. If you have any doubts or issues about this, you can go [here](https://github.com/juancamilocc/virtual_resources/wiki/configuration-cycle-cicd#jenkins-configuration).
+**NOTE:** This guide assummes that the user already has deployed Jenkins and ArgoCD in a Kubernetes cluster. If you have any doubts or issues about this, you can go [here](https://github.com/juandariasgomez/virtual_resources/wiki/configuration-cycle-cicd#jenkins-configuration).
 
 ## Setup our Golang application
 
-For the example, we will use the following repository, you can see it [here](https://github.com/juancamilocc/rock_paper_scissors).
+For the example, we will use the following repository, you can see it [here](https://github.com/juandariasgomez/rock_paper_scissors).
 
 First, we must define the `Dockerfile` to build our application, in this case we will use the following.
 
@@ -67,7 +67,7 @@ metadata:
 spec:
   containers:
     - name: rocky
-      image: ghcr.io/juancamilocc/builders:rocky8-docker
+      image: ghcr.io/juandariasgomez/builders:rocky8-docker
       imagePullPolicy: IfNotPresent
       tty: true
       securityContext:
@@ -98,7 +98,7 @@ spec:
         }
     }
     environment {
-        REPOSITORY = 'github.com/juancamilocc/rock_paper_scissors.git' 
+        REPOSITORY = 'github.com/juandariasgomez/rock_paper_scissors.git' 
         BRANCH = 'deployment'
         MANIFEST = 'deployment.yaml' 
         IMAGE_TAG = sh(script: 'git rev-parse --short HEAD', returnStdout: true).trim()
@@ -141,7 +141,7 @@ spec:
                                 withCredentials([usernamePassword(credentialsId: 'credentials-github', usernameVariable: 'GIT_USERNAME', passwordVariable: 'GIT_PASSWORD')]) {
                                     sh '''
                                         git config --global user.email "jccoloradoc@uqvirtual.edu.co"
-                                        git config --global user.name "juancamilocc"
+                                        git config --global user.name "juandariasgomez"
                                         git clone -b $BRANCH --depth 5 https://GIT_USERNAME:$GIT_PASSWORD@$REPOSITORY
                                         cd rock_paper_scissors/deployment/staging
                                         sed -i "s/\\(image:.*:\\).*/\\1$IMAGE_TAG-$DATE-staging/" $MANIFEST
@@ -175,7 +175,7 @@ spec:
 }
 ```
 
-As you can see, the pipeline uses the image `ghcr.io/juancamilocc/builders:rocky8-docker`, if you also want to use it or build it for yourself, here is the Dockerfile.
+As you can see, the pipeline uses the image `ghcr.io/juandariasgomez/builders:rocky8-docker`, if you also want to use it or build it for yourself, here is the Dockerfile.
 
 ```docker
 FROM rockylinux:8-minimal
@@ -194,7 +194,7 @@ RUN microdnf install docker-ce docker-ce-cli containerd.io
 CMD ["bash", "-c", "dockerd"]
 ```
 
-It is a preconfigured image, you can find it [here](https://github.com/users/juancamilocc/packages/container/builders/263190758?tag=rocky8-docker). The repository should look like this.
+It is a preconfigured image, you can find it [here](https://github.com/users/juandariasgomez/packages/container/builders/263190758?tag=rocky8-docker). The repository should look like this.
 
 ![Code repository](useful-tools/images/cicd-cycle/main-branch.png)
 
@@ -382,4 +382,4 @@ Finally, let's review the web app.
 
 ### Conclusions
 
-In this guide, you learned how to deploy a Golang application in a CI/CD cycle using Jenkins and ArgoCD. In the next guide, you will learn how to add notifications **[Add notifications in CI/CD Cycle](https://github.com/juancamilocc/virtual_resources/wiki/notifications-cicd-cycle)** depending of the execution pipeline's state. It is important to keep in mind that you can adapt this process for deploying any application developed in any language.
+In this guide, you learned how to deploy a Golang application in a CI/CD cycle using Jenkins and ArgoCD. In the next guide, you will learn how to add notifications **[Add notifications in CI/CD Cycle](https://github.com/juandariasgomez/virtual_resources/wiki/notifications-cicd-cycle)** depending of the execution pipeline's state. It is important to keep in mind that you can adapt this process for deploying any application developed in any language.

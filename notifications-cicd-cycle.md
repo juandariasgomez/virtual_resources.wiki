@@ -2,7 +2,7 @@
 
 In this guide, you will learn how to add notifications in a CI/CD cycle using Jenkins, through email, Teams and Slack, as an additional step.
 
-**NOTE:** We will buil upon the previous guide [Deploying our first application in Kubernetes with a CI/CD cycle using Jenkins and ArgoCD](https://github.com/juancamilocc/virtual_resources/wiki/deploy-first-app-cicd-cycle), where we deployed a Golang application.
+**NOTE:** We will buil upon the previous guide [Deploying our first application in Kubernetes with a CI/CD cycle using Jenkins and ArgoCD](https://github.com/juandariasgomez/virtual_resources/wiki/deploy-first-app-cicd-cycle), where we deployed a Golang application.
 
 You can view the general workflow here.
 
@@ -566,4 +566,4 @@ post {
 
 ## Conclusions
 
-You learned how to configure email, Teams, and Slack notifications from Jenkins. Having a notification system in your CI/CD cycle is crucial; it keeps the entire team informed and enables quick decision-making and actions. Effective notifications help to identify and resolve issues promptly, thereby improving the overall efficiency of the development process. In the next guide **[Linters and Formatters in CI/CD cycle](https://github.com/juancamilocc/virtual_resources/wiki/linters-formatters-cicd-cycle)**, we will discuss how to incorporate linters and formatters for static code analysis.
+You learned how to configure email, Teams, and Slack notifications from Jenkins. Having a notification system in your CI/CD cycle is crucial; it keeps the entire team informed and enables quick decision-making and actions. Effective notifications help to identify and resolve issues promptly, thereby improving the overall efficiency of the development process. In the next guide **[Linters and Formatters in CI/CD cycle](https://github.com/juandariasgomez/virtual_resources/wiki/linters-formatters-cicd-cycle)**, we will discuss how to incorporate linters and formatters for static code analysis.

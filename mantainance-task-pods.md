@@ -1,6 +1,6 @@
 # Cleanup Pods Maintenance Task
 
-In this guide, you will learn how to implement a CronJob to clean up evicted, succeeded, and failed pods in a Kubernetes environment. This task can be included in your daily checks and contributes to automated cluster health verification processes. All files can be found in this [repository](https://github.com/juancamilocc/virtual_resources/tree/main/cleanup-pods).
+In this guide, you will learn how to implement a CronJob to clean up evicted, succeeded, and failed pods in a Kubernetes environment. This task can be included in your daily checks and contributes to automated cluster health verification processes. All files can be found in this [repository](https://github.com/juandariasgomez/virtual_resources/tree/main/cleanup-pods).
 
 ## Bash executable
 

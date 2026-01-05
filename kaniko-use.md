@@ -40,7 +40,7 @@ ENV DOCKER_CONFIG=/kaniko/.docker/
 SHELL ["/bin/sh", "-c"]
 ```
 
-**NOTE:** You can build it yourself or pull it directly from `ghcr.io/juancamilocc/builders:kaniko`.
+**NOTE:** You can build it yourself or pull it directly from `ghcr.io/juandariasgomez/builders:kaniko`.
 
 ## Create a Docker Registry Secret
 
@@ -80,7 +80,7 @@ metadata:
 spec:
   containers:
     - name: kaniko
-      image: ghcr.io/juancamilocc/builders:kaniko
+      image: ghcr.io/juandariasgomez/builders:kaniko
       imagePullPolicy: IfNotPresent
       tty: true
       securityContext:
@@ -200,7 +200,7 @@ spec:
     }
     post {
         // Here you can modify or use other notification methods with Google, Teams, Email among others.
-        // You can check any of them here: https://github.com/juancamilocc/virtual_resources/wiki/notifications-cicd-cycle
+        // You can check any of them here: https://github.com/juandariasgomez/virtual_resources/wiki/notifications-cicd-cycle
         success {
             slackSend(
                 channel: 'notifications',

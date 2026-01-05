@@ -2,7 +2,7 @@
 
 In this guide, you will learn how to configure an ILM (Index Lifecycle Management) and Snapshot strategy to ensure proper log rotation and free up disk space in your ELK stack. This will help you prevent the ELK stack from becoming blocked and reduce the heavy processes associated with log management.
 
-**NOTE:** This guide assumes that, you already have an ELK stack running receiving logs from filebeat. Otherwise, you can go to [ELK configuration to get Kubernetes logs using Filebeat](https://github.com/juancamilocc/virtual_resources/wiki/elk-configuration-filebeat) and check how to initialize an ELK stack and send logs from filebeat correctly.
+**NOTE:** This guide assumes that, you already have an ELK stack running receiving logs from filebeat. Otherwise, you can go to [ELK configuration to get Kubernetes logs using Filebeat](https://github.com/juandariasgomez/virtual_resources/wiki/elk-configuration-filebeat) and check how to initialize an ELK stack and send logs from filebeat correctly.
 
 ## Table of Content
 

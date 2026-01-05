@@ -13,7 +13,7 @@ The Bash script that automates the backup process is shown below.
 
 SNAPSHOT_FILE="vault-snapshot-$(date +%F).snap"
 VAULT_ADDR="vault.vault.svc.cluster.local:8200"
-BUCKET_NAME="backup-vault-juancamilocc"
+BUCKET_NAME="backup-vault-juandariasgomez"
 CLOUD_PROVIDER=${1:-"aws"}
 
 echo "Finding Vault leader pod..."
